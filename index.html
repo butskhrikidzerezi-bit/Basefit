@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BaseFit</title>
+    <script>try{var t=localStorage.getItem("basefit-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark.css">
+</head>
+<body>
+<a href="contact.html" class="side-tab-button"><span>Book a Trial Class Now</span></a>
+
+<header>
+    <a class="brand" href="index.html">BASE<span>FIT</span></a>
+
+    <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="classes.html">Classes</a>
+            <a href="plans.html">Plans</a>
+            <a href="contact.html" class="contact">Contact</a>
+
+        <div class="orange">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" class="logo">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6m0 14c-2.03 0-4.43-.82-6.14-2.88a9.95 9.95 0 0 1 12.28 0C16.43 19.18 14.03 20 12 20" />
+            </svg>
+            <a href="login.html" class="login">Log In</a>
+            <a href="#cart" class="cart">CART <span class="count">0</span></a>
+            <button onclick="location.href='plans.html'">Membership</button>
+        </div>
+    </nav>
+
+    <div id="menuToggle">
+        <input id="checkbox" type="checkbox">
+        <label class="toggle" for="checkbox">
+            <div class="bar bar--top"></div>
+            <div class="bar bar--middle"></div>
+            <div class="bar bar--bottom"></div>
+        </label>
+    </div>
+</header>
+
+<main class="home">
+        <section class="section1">
+            <h3>Base Fit - Functional Fitness Studio</h3>
+            <h1>WHERE FITNESS BECOMES YOUR LIFESTYLE</h1>
+            <button>Book Now</button>
+        </section>
+
+        <section class="section2" id="section-2">
+            <div class="overlay-card">
+                <div class="card-image">
+                    <img src="https://cdn.pixabay.com/animation/2025/08/10/15/50/15-50-59-754_512.gif" alt="Athlete working out">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title">ABOUT<br>BASE FIT<br>STUDIO</h2>
+                    <p class="card-text">
+                        At BaseFit, we believe fitness is more than just lifting weights. It's about building confidence, developing
+                        discipline, and becoming stronger every single day.
+
+                        Our goal is to create a motivating environment where everyone feels welcome, challenged, and supported. With
+                        expert coaching, effective training programs, and a community that pushes you forward, we're here to help
+                        you reach your full potential.
+
+                        Whether you're just starting your fitness journey or looking to take your training to the next level,
+                        BaseFit is where your progress begins.
+                    </p>
+                    <p class="card-text">NO EXCUSES. NO LIMITS. JUST PROGRESS.</p>
+                    <a href="about.html" class="btn-read-more">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section3" id="section-3">
+            <h1>OUR CLASSES</h1>
+            <div class="section3-container">
+            <div class="section3-card">
+                <img src="https://media.istockphoto.com/id/516923964/photo/muscular-man-in-starting-position-of-a-race.webp?a=1&b=1&s=612x612&w=0&k=20&c=gpqdkbjewmHMlD_O8XIRiB0OuzapSWpe4SJNy_wN8aA=" alt="Base Endurance">
+                <h2>Base Endurance</h2>
+                <p>$35</p>
+                <button data-add data-name="Base Endurance class" data-price="35">Book Now</button>
+            </div>
+            <div class="section3-card">
+                <img src="https://static.wixstatic.com/media/c837a6_e863b155f5344d22ae8ce63ef9a7bb52~mv2.png" alt="Base HIIT">
+                <h2>Base HIIT</h2>
+                <p>$35</p>
+                <button data-add data-name="Base HIIT class" data-price="35">Book Now</button>
+            </div>
+            <div class="section3-card">
+                <img src="https://static.wixstatic.com/media/11062b_ead1a4e10809426fa1412da6d535abb2~mv2.jpg" alt="Base Strength">
+                <h2>Base Strength</h2>
+                <p>$35</p>
+                <button data-add data-name="Base Strength class" data-price="35">Book Now</button>
+            </div>
+            </div>
+        </section>
+
+        <section id="section-4" class="section-4">
+            <div class="section-4-heading">
+                <h2>Join Base and<br>Transform Your Body<br>and Mind</h2>
+            </div>
+
+        <div class="section-4-row">
+            <div class="section-4-image"><img src="https://static.wixstatic.com/media/11062b_1198e4fdd88345f1bee7650b131549c8~mv2.jpg/v1/fill/w_901,h_699,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/Battle%20Rope%20Workout.jpg" alt="Community"></div><div class="section-4-content"><h2>Community</h2><p>Find your people and become part of a community that pushes you to be better. Train together, support each other and grow stronger every day.</p></div>
+        </div>
+
+        <div class="section-4-row reverse">
+            <div class="section-4-content"><h2>Motivation</h2><p>Stay focused, challenge yourself and keep moving forward. At BaseFit, every workout is another opportunity to become stronger.</p></div><div class="section-4-image"><img src="https://static.wixstatic.com/media/1c58048eba424fea9064774349d36408.jpg/v1/fill/w_901,h_683,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/Fitness%20Training%20Session.jpg" alt="Motivation"></div>
+        </div>
+
+        <div class="section-4-row">
+            <div class="section-4-image"><img src="https://static.wixstatic.com/media/11062b_c7e03b75f71546d2b6703732880079ce~mv2.jpg/v1/fill/w_901,h_670,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/Fitness%20Training%20Session.jpg" alt="Results"></div><div class="section-4-content"><h2>Results</h2><p>See what consistency and dedication can achieve. Build strength, improve your fitness and celebrate every milestone along your journey.</p></div>
+        </div>
+        </section>
+</main>
+
+<footer class="with-image">
+    <div class="site-footer">
+        <section class="mobile-section">
+            <h1>JOIN US ON MOBILE!</h1>
+            <p>Download the app to easily stay updated on the go.</p>
+            <div class="store-buttons">
+                <a href="#" class="store-button">
+                    <span class="store-icon"></span>
+                    <span><small>Download on the</small><strong>App Store</strong></span>
+                </a>
+                <a href="#" class="store-button">
+                    <span class="store-icon">&#9654;</span>
+                    <span><small>GET IT ON</small><strong>Google Play</strong></span>
+                </a>
+            </div>
+        </section>
+        <section class="footer-info">
+            <div class="footer-logo">
+                <h1>BASE<span>FIT</span></h1>
+                <a href="contact.html" class="trial-button">Book a Trial Class Now</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Visit Us</h3>
+                <p>500 Terry Francine Street<br>San Francisco, CA 94158<br>United States</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email: info@my-domain.com<br>Tel: 123-456-7890<br>Fax: 123-456-7890</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com">f</a>
+                    <a href="https://www.instagram.com">◎</a>
+                    <a href="https://www.youtube.com">▶</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="classes.html">Classes</a>
+                <a href="plans.html">Plans</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="refund.html">Refund Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="accessibility.html">Accessibility Statement</a>
+                </div>
+                <p>&copy; 2026 by Base Fit Studio.</p>
+            </div>
+        </section>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

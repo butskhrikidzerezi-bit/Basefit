@@ -1,0 +1,167 @@
+/* =====================================================
+   DARK MODE
+   Loaded after style.css on every page. Everything here only applies
+   when <html data-theme="dark"> (set by the toggle button in the header,
+   or automatically if the visitor's device is set to dark).
+   Change the colors below to restyle dark mode.
+   ===================================================== */
+
+/* ---- Dark mode switch ----
+   From Uiverse.io by nihad-abbasov - https://uiverse.io/nihad-abbasov/smooth-fly-9
+   MIT License, Copyright (c) Galahhad, Galahhad (Galahad), nihad-abbasov (Nihad Abbasov)
+   (class names renamed to .theme-switch__* so they cannot clash with other styles) */
+.theme-switch {
+  --switch-bg: rgb(135, 150, 165);
+  --switch-width: 48px;
+  --switch-height: 20px;
+
+  --circle-diameter: 32px;
+  --circle-bg: rgb(232, 89, 15);
+  --circle-inset: calc((var(--circle-diameter) - var(--switch-height)) / 2);
+
+  display: block;
+  flex-shrink: 0;
+}
+
+/* the real checkbox stays in the page (hidden) so the keyboard still works */
+.theme-switch input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.theme-switch__slider {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: var(--switch-width);
+  height: var(--switch-height);
+  background: var(--switch-bg);
+  border-radius: 999px;
+  position: relative;
+  cursor: pointer;
+}
+
+.theme-switch input:focus-visible + .theme-switch__slider { outline: 2px solid #ed5838; outline-offset: 6px; }
+
+.theme-switch__circle {
+  top: calc(var(--circle-inset) * -1);
+  left: 0;
+  width: var(--circle-diameter);
+  height: var(--circle-diameter);
+  position: absolute;
+  background: var(--circle-bg);
+  border-radius: inherit;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjAiIHdpZHRoPSIyMCIgdmlld0JveD0iMCAwIDIwIDIwIj4KICAgIDxwYXRoIGZpbGw9IiNmZmYiCiAgICAgICAgZD0iTTkuMzA1IDEuNjY3VjMuNzVoMS4zODlWMS42NjdoLTEuMzl6bS00LjcwNyAxLjk1bC0uOTgyLjk4Mkw1LjA5IDYuMDcybC45ODItLjk4Mi0xLjQ3My0xLjQ3M3ptMTAuODAyIDBMMTMuOTI3IDUuMDlsLjk4Mi45ODIgMS40NzMtMS40NzMtLjk4Mi0uOTgyek0xMCA1LjEzOWE0Ljg3MiA0Ljg3MiAwIDAwLTQuODYyIDQuODZBNC44NzIgNC44NzIgMCAwMDEwIDE0Ljg2MiA0Ljg3MiA0Ljg3MiAwIDAwMTQuODYgMTAgNC44NzIgNC44NzIgMCAwMDEwIDUuMTM5em0wIDEuMzg5QTMuNDYyIDMuNDYyIDAgMDExMy40NzEgMTBhMy40NjIgMy40NjIgMCAwMS0zLjQ3MyAzLjQ3MkEzLjQ2MiAzLjQ2MiAwIDAxNi41MjcgMTAgMy40NjIgMy40NjIgMCAwMTEwIDYuNTI4ek0xLjY2NSA5LjMwNXYxLjM5aDIuMDgzdi0xLjM5SDEuNjY2em0xNC41ODMgMHYxLjM5aDIuMDg0di0xLjM5aC0yLjA4NHpNNS4wOSAxMy45MjhMMy42MTYgMTUuNGwuOTgyLjk4MiAxLjQ3My0xLjQ3My0uOTgyLS45ODJ6bTkuODIgMGwtLjk4Mi45ODIgMS40NzMgMS40NzMuOTgyLS45ODItMS40NzMtMS40NzN6TTkuMzA1IDE2LjI1djIuMDgzaDEuMzg5VjE2LjI1aC0xLjM5eiIgLz4KPC9zdmc+");
+  background-repeat: no-repeat;
+  background-position: center center;
+  -webkit-transition: left 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, -webkit-transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  -o-transition: left 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  transition: left 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, -webkit-transform 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  box-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2), 0px 1px 1px 0px rgba(0,0,0,0.14), 0px 1px 3px 0px rgba(0,0,0,0.12);
+}
+
+.theme-switch__circle::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: inherit;
+  -webkit-transition: all 500ms;
+  -o-transition: all 500ms;
+  transition: all 500ms;
+  opacity: 0;
+}
+
+.theme-switch input:checked + .theme-switch__slider .theme-switch__circle {
+  left: calc(100% - var(--circle-diameter));
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjAiIHdpZHRoPSIyMCIgdmlld0JveD0iMCAwIDIwIDIwIj4KICAgIDxwYXRoIGZpbGw9IiNmZmYiCiAgICAgICAgZD0iTTQuMiAyLjVsLS43IDEuOC0xLjguNyAxLjguNy43IDEuOC42LTEuOEw2LjcgNWwtMS45LS43LS42LTEuOHptMTUgOC4zYTYuNyA2LjcgMCAxMS02LjYtNi42IDUuOCA1LjggMCAwMDYuNiA2LjZ6IiAvPgo8L3N2Zz4=");
+  background-color: rgb(0, 56, 146);
+}
+
+.theme-switch input:active + .theme-switch__slider .theme-switch__circle::before {
+  -webkit-transition: 0s;
+  -o-transition: 0s;
+  transition: 0s;
+  opacity: 1;
+  width: 0;
+  height: 0;
+}
+
+/* ---- Dark colors ---- */
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body { background: #0d0d0d; }
+
+/* Home: about card */
+html[data-theme="dark"] .section2 { border-color: #2a2a2a; background: #1b1b1b; }
+html[data-theme="dark"] .card-title { color: #f5f4f2; }
+html[data-theme="dark"] .card-text { color: #d4d2ce; }
+
+/* Home: class cards */
+html[data-theme="dark"] .section3-card { border: 1px solid #2e2e2e; background: #1f1f1f; }
+html[data-theme="dark"] .section3-card h2,
+html[data-theme="dark"] .section3-card p { color: #f5f4f2; }
+
+/* Home: community / motivation / results */
+html[data-theme="dark"] .section-4 { border-color: #2a2a2a; background: #161616; }
+html[data-theme="dark"] .section-4-heading { background: #2b2a55; }
+html[data-theme="dark"] .section-4-heading h2 { color: #fff; }
+html[data-theme="dark"] .section-4-content { background: #1a1a1a; }
+html[data-theme="dark"] .section-4-content h2 { color: #f5f4f2; }
+html[data-theme="dark"] .section-4-content p { color: #c9c6c0; }
+html[data-theme="dark"] .section-4-row.reverse .section-4-content { background: #080808; }
+
+/* Inner pages: bands and cards */
+html[data-theme="dark"] .band.light { background: #161616; color: #f0eeea; }
+html[data-theme="dark"] .band.dark { background: #0f0f0f; }
+html[data-theme="dark"] .note { border-left-color: #555; }
+html[data-theme="dark"] .card { border: 1px solid #2e2e2e; background: #1f1f1f; color: #f0eeea; }
+html[data-theme="dark"] .plan li { border-bottom-color: #3a3a3a; }
+html[data-theme="dark"] .plan.featured { border-color: #ed5838; background: #ed5838; color: #111; }
+html[data-theme="dark"] .plan.featured li { border-color: rgba(0, 0, 0, 0.25); }
+
+/* Forms (contact + login) */
+html[data-theme="dark"] .form,
+html[data-theme="dark"] .login-card { border: 1px solid #2e2e2e; background: #1f1f1f; color: #f0eeea; }
+html[data-theme="dark"] .form input,
+html[data-theme="dark"] .form select,
+html[data-theme="dark"] .form textarea,
+html[data-theme="dark"] .login-card input[type="email"],
+html[data-theme="dark"] .login-card input[type="password"] { border-color: #444; background: #2a2a2a; color: #f0eeea; }
+html[data-theme="dark"] .form input::placeholder,
+html[data-theme="dark"] .form textarea::placeholder,
+html[data-theme="dark"] .login-card input::placeholder { color: #8d8a85; }
+html[data-theme="dark"] .login-card .sub { color: #b5b2ac; }
+html[data-theme="dark"] .thanks,
+html[data-theme="dark"] .login-msg { color: #5fd07f; }
+
+/* Classes page */
+html[data-theme="dark"] .class-info { background: #1f1f1f; color: #f0eeea; }
+html[data-theme="dark"] .class-price { background: #2a2a2a; color: #f5f4f2; }
+
+/* Legal pages */
+html[data-theme="dark"] .band .legal .lead { color: #d4d2ce; }
+html[data-theme="dark"] .band .legal .updated { color: #9a9893; }
+
+/* Cart pop-out */
+html[data-theme="dark"] .cart-drawer { background: #1b1b1b; color: #f0eeea; }
+html[data-theme="dark"] .cart-head,
+html[data-theme="dark"] .cart-item { border-color: #333; }
+html[data-theme="dark"] .cart-foot { border-top-color: #333; background: #222; }
+html[data-theme="dark"] .cart-close { color: #f0eeea; }
+html[data-theme="dark"] .cart-close:hover { color: #ed5838; }
+html[data-theme="dark"] .cart-item .meta { color: #aaa; }
+html[data-theme="dark"] .qty button { border-color: #444; background: #2a2a2a; color: #f0eeea; }
+html[data-theme="dark"] .qty button:hover { background: #333; }
+html[data-theme="dark"] .link-btn { color: #b5b2ac; }

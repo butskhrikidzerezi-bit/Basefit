@@ -1,0 +1,170 @@
+
+
+/* Classes page polish */
+.page-hero.center {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(75px, 10vw, 125px) 8% clamp(65px, 8vw, 100px);
+    background: linear-gradient(125deg, #ed5838 0%, #c94627 70%, #a8321b 100%);
+    color: #fff;
+    text-align: center;
+}
+
+.page-hero.center h1 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: 900;
+    letter-spacing: -0.055em;
+    line-height: 0.95;
+    text-transform: uppercase;
+}
+
+.class-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 34px clamp(18px, 5vw, 76px) 70px;
+    background: #101010;
+}
+
+.class-row {
+    width: min(1280px, 100%);
+    min-height: 470px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid #353535;
+    border-radius: 8px;
+    background: #1b1b1b;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+.class-image {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    background: #202020;
+}
+
+.class-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(75%);
+    transition: transform 0.65s ease, filter 0.65s ease;
+}
+
+.class-row:hover .class-image img {
+    transform: scale(1.045);
+    filter: grayscale(15%);
+}
+
+.class-info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: clamp(32px, 5vw, 76px);
+    background: #f5f4f1;
+    color: #111;
+}
+
+.class-info::before {
+    content: "BASEFIT TRAINING";
+    margin-bottom: 22px;
+    color: #c94627;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+}
+
+.class-info h2 {
+    max-width: 520px;
+    margin: 0 0 18px;
+    font-size: clamp(34px, 4vw, 58px);
+    font-weight: 900;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+}
+
+.class-price {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 0 28px;
+    padding: 8px 14px;
+    border-left: 4px solid #ed5838;
+    background: #e8e5df;
+    color: #171717;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.class-info .btn {
+    min-width: 150px;
+    padding: 14px 24px;
+    border: 2px solid #c94627;
+    border-radius: 3px;
+    background: #c94627;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.class-info .btn:hover {
+    transform: translateY(-3px);
+    background: transparent;
+    color: #c94627;
+}
+
+@media (max-width: 868px) {
+    .class-list {
+        gap: 18px;
+        padding: 22px 18px 48px;
+    }
+
+    .class-row {
+        min-height: 0;
+        grid-template-columns: 1fr;
+    }
+
+    .class-image {
+        min-height: 0;
+        height: clamp(230px, 55vw, 390px);
+    }
+
+    .class-row.reverse .class-image {
+        order: 0;
+    }
+
+    .class-info {
+        min-height: 260px;
+        padding: 34px 28px 38px;
+    }
+
+    .class-info h2 {
+        font-size: clamp(34px, 8vw, 50px);
+    }
+}
+
+@media (max-width: 500px) {
+    .page-hero.center {
+        padding: 66px 20px 58px;
+    }
+
+    .class-list {
+        padding: 16px 12px 36px;
+    }
+
+    .class-info {
+        min-height: 235px;
+        padding: 28px 22px 32px;
+    }
+}
